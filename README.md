@@ -10,7 +10,7 @@ Chat from Lark / Feishu with the Claude Code or Codex session **already running*
 ### 安装
 
 ```bash
-npx skills add okteam99/lark-chat -g -y
+npx skills add okteam99/lark-chat -g -y -a claude-code codex
 ```
 
 需要 Node.js 18 或更高版本。没有服务器，不需要公网地址，也不用 `npm install`。
@@ -68,7 +68,7 @@ writable_roots = ["/Users/你的用户名/.lark-chat"]
 ### Install
 
 ```bash
-npx skills add okteam99/lark-chat -g -y
+npx skills add okteam99/lark-chat -g -y -a claude-code codex
 ```
 
 Requires Node.js 18+. No server, no public URL, no `npm install`.
